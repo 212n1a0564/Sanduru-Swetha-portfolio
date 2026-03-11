@@ -1,0 +1,2 @@
+# portfolie
+A personal portfolio website showcasing my skills, education, and projects as a Computer Science Engineer. Built using HTML, CSS, and JavaScript with a responsive and elegant design. Features sections for About, Projects, and Contact, highlighting AI, IoT, and web development work.
